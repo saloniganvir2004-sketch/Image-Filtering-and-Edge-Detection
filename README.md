@@ -1,44 +1,54 @@
-# Image Filtering and Edge Detection
+# VisionForge Pro
+### Advanced Image Processing and Computer Vision Workbench
 
-## Project Overview
+VisionForge Pro is an interactive computer vision application for image enhancement, edge detection, segmentation, frequency-domain analysis, denoising benchmarks, and multi-stage image processing.
 
-This project demonstrates fundamental image filtering and edge detection techniques using Python, OpenCV, NumPy, and Matplotlib.
+## Features
 
-It explores convolution-based image processing operations using different spatial filters and kernels.
+- Image Enhancement: Gaussian, Mean, Median, Bilateral, CLAHE, Unsharp Mask, Non-Local Means, Laplacian and LoG.
+- Edge Detection: Canny, Sobel, Prewitt and Roberts.
+- Segmentation: Adaptive thresholding, morphology and connected components.
+- Frequency Analysis: Fourier magnitude spectrum, low-pass and high-pass filtering.
+- Denoising Benchmark: Quantitative comparison using MSE, PSNR and SSIM.
+- Pipeline Studio: Sequential image-processing operations.
+- Image Diagnostics: Image statistics, entropy and intensity histogram.
+- PNG export of processed images.
 
-## Implemented Techniques
+## Screenshots
 
-1. Mean/Averaging Filter
-   - Applies a 3×3 averaging kernel to smooth images.
+### Frequency Analysis
+![Frequency Analysis](docs/screenshots/frequency-analysis.png)
 
-2. Gaussian Filter
-   - Uses a Gaussian kernel for image smoothing and noise reduction.
+### Image Diagnostics
+![Image Diagnostics](docs/screenshots/image-diagnostics.png)
 
-3. Laplacian Filter
-   - Applies a Laplacian kernel to highlight image edges and intensity changes.
+### Image Enhancement — LoG
+![LoG Enhancement](docs/screenshots/enhancement-log.png)
 
-4. Laplacian of Gaussian (LoG)
-   - Combines Gaussian smoothing and Laplacian filtering for edge detection.
+### Image Enhancement — Non-Local Means
+![Non-Local Means](docs/screenshots/enhancement-non-local-means.png)
 
-## Technologies Used
+### Canny Edge Detection
+![Canny Edge Detection](docs/screenshots/edge-detection-canny.png)
 
-- Python
-- OpenCV
-- NumPy
-- Matplotlib
-- Google Colab
+### Segmentation and Morphology
+![Segmentation](docs/screenshots/segmentation-morphology.png)
 
-## Project Structure
+### Denoising Benchmark
+![Denoising Benchmark](docs/screenshots/denoising-benchmark.png)
 
-Image-Filtering-and-Edge-Detection/
-├── Image_Filtering_and_Edge_Detection.ipynb
-├── README.md
-└── requirements.txt
+### Pipeline Studio
+![Pipeline Studio](docs/screenshots/pipeline-studio.png)
 
-## Execution
+## Technology Stack
 
-1. Open the notebook in Google Colab or Jupyter Notebook.
-2. Upload an input image when prompted.
-3. Execute the notebook cells sequentially.
-4. Compare the original, grayscale, filtered, and edge-detected images.
+Python, OpenCV, NumPy, scikit-image, Streamlit, Plotly, Pandas, Pillow and Pytest.
 
+## Installation
+
+```bash
+git clone https://github.com/saloniganvir2004-sketch/Image-Filtering-and-Edge-Detection.git
+cd Image-Filtering-and-Edge-Detection
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
